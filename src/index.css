@@ -1,0 +1,65 @@
+:root {
+  /* Современная минималистичная монохромная палитра */
+  --bg: #fafafa;
+  --bg-alt: #f2f1ef;
+  --surface: #ffffff;
+  --ink: #1c1c1e;
+  --ink-soft: #6a6a6e;
+  --ink-faint: #9a9a9e;
+  --line: #e3e2e0;
+  --line-soft: #ededec;
+  --accent: #2b2b2e;
+
+  --sans: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  color: var(--ink);
+  background: var(--bg);
+  font-family: var(--sans);
+  font-weight: 300;
+  font-size: 17px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 100%;
+  margin: 0 auto;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--sans);
+  font-weight: 400;
+  color: var(--ink);
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+button {
+  font-family: var(--sans);
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  :root {
+    font-size: 16px;
+  }
+}

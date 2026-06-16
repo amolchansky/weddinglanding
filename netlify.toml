@@ -1,0 +1,11 @@
+# Конфигурация Netlify (нужна, если подключишь сайт через git-репозиторий).
+# Для способа «drag & drop» достаточно перетащить папку dist — этот файл не обязателен.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
